@@ -34,6 +34,31 @@ Construo sistemas para a rede estadual de ensino de Goiás: plataformas de agent
 
 ---
 
+### Ferramentas de IA
+
+Criei 16 ferramentas em português para testar buscas, planejar o uso de LLMs e avaliar modelos e dados. Cada demo roda no navegador, com exemplos fictícios e opção de importar seu próprio JSON.
+
+| Código no GitHub | Para que serve | Demo |
+|---|---|---|
+| [RAG em Foco](https://github.com/Danielbosco5/rag-em-foco) | Comparar duas buscas por Recall@k e MRR | [Testar](https://danielbosco5.github.io/rag-em-foco/) |
+| [Corte de Contexto](https://github.com/Danielbosco5/corte-de-contexto) | Dividir documentos em trechos sobrepostos | [Testar](https://danielbosco5.github.io/corte-de-contexto/) |
+| [Busca BM25](https://github.com/Danielbosco5/busca-bm25) | Ordenar textos por relevância para uma consulta | [Testar](https://danielbosco5.github.io/busca-bm25/) |
+| [Fusão de Rankings](https://github.com/Danielbosco5/fusao-de-rankings) | Combinar buscas vetoriais e lexicais com RRF | [Testar](https://danielbosco5.github.io/fusao-de-rankings/) |
+| [Vizinho Vetorial](https://github.com/Danielbosco5/vizinho-vetorial) | Comparar cosseno e distância euclidiana | [Testar](https://danielbosco5.github.io/vizinho-vetorial/) |
+| [Custo de LLM](https://github.com/Danielbosco5/custo-de-llm) | Estimar o gasto com tokens de entrada, saída e cache | [Testar](https://danielbosco5.github.io/custo-de-llm/) |
+| [Mochila de Contexto](https://github.com/Danielbosco5/mochila-de-contexto) | Escolher trechos relevantes que cabem no limite de tokens | [Testar](https://danielbosco5.github.io/mochila-de-contexto/) |
+| [Bancada de Prompts](https://github.com/Danielbosco5/bancada-de-prompts) | Gerar variações de prompts para testes | [Testar](https://danielbosco5.github.io/bancada-de-prompts/) |
+| [Raio X do Classificador](https://github.com/Danielbosco5/raio-x-do-classificador) | Analisar F1 por classe e a matriz de confusão | [Testar](https://danielbosco5.github.io/raio-x-do-classificador/) |
+| [Limiar de Decisão](https://github.com/Danielbosco5/limiar-de-decisao) | Encontrar o limiar de maior F1 na amostra | [Testar](https://danielbosco5.github.io/limiar-de-decisao/) |
+| [Calibração em Faixas](https://github.com/Danielbosco5/calibracao-em-faixas) | Medir a calibração com ECE e Brier | [Testar](https://danielbosco5.github.io/calibracao-em-faixas/) |
+| [Fila de Anotação](https://github.com/Danielbosco5/fila-de-anotacao) | Escolher amostras para revisão por incerteza | [Testar](https://danielbosco5.github.io/fila-de-anotacao/) |
+| [Auditor de Conversas](https://github.com/Danielbosco5/auditor-de-conversas) | Validar diálogos de treino e exportar os aprovados | [Testar](https://danielbosco5.github.io/auditor-de-conversas/) |
+| [Acordo de Rótulos](https://github.com/Danielbosco5/acordo-de-rotulos) | Medir a concordância entre avaliadores com kappa de Cohen | [Testar](https://danielbosco5.github.io/acordo-de-rotulos/) |
+| [Detector de Repetições](https://github.com/Danielbosco5/detector-de-repeticoes) | Detectar textos parecidos pela similaridade de Jaccard | [Testar](https://danielbosco5.github.io/detector-de-repeticoes/) |
+| [Radar de Deriva](https://github.com/Danielbosco5/radar-de-deriva) | Comparar distribuições com a divergência de Jensen–Shannon | [Testar](https://danielbosco5.github.io/radar-de-deriva/) |
+
+---
+
 ### Stack
 
 - **IA & Agentes** — RAG, agentes e subagentes, LangChain, ChromaDB, Qdrant, embeddings, busca híbrida (BM25 + vetorial), Gemini, Llama (Ollama), Claude
