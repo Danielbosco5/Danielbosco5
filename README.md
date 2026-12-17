@@ -17,7 +17,6 @@ Construo sistemas para a rede estadual de ensino de Goiás: plataformas de agent
 |---|---|---|
 | **NetEscola+** 🏆 | Assistente de aprendizagem personalizado: analisa o desempenho do estudante, gera planos de estudo pela Matriz Curricular de Goiás e cria quizzes adaptativos. Vencedor no AI & Edu Summit (MIT · Google for Education). | React · TypeScript · Gemini · Vite |
 | **EduAgentes (Edu)** | Assistente de atendimento da rede no WhatsApp e no chat, com RAG híbrido em 3 estágios (documentos com Llama local, links e conhecimento geral), base de conhecimento atualizada em lotes e painel de atendimento humano com SLA. | Next.js · Material-UI · FastAPI · LangChain · ChromaDB · Llama |
-| **Triagem AI** | Triagem inteligente de demandas de TI: cruza o histórico de chamados e a documentação para sugerir a causa provável e o sistema responsável, com aprovação humana que realimenta a base. | Next.js · FastAPI · PostgreSQL · Qdrant · Ollama · n8n |
 
 #### Sistemas para a rede estadual
 
