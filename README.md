@@ -27,8 +27,6 @@ Construo sistemas para a rede estadual de ensino de Goiás: plataformas de agent
 | **ArteEduca** | Plataforma educacional de arte com autenticação, gestão de conteúdo e painel administrativo. | React · Express · SQL Server · Material-UI |
 | **Gestão da Academia SEDUC** | Dashboard administrativo com dados em tempo real e relatórios analíticos. | React 19 · TypeScript · Tailwind · Supabase · Recharts |
 
-*Os repositórios desses sistemas são institucionais e ficam no GitLab da SEDUC-GO.*
-
 #### Projeto pessoal
 
 | Projeto | O que é | Stack |
