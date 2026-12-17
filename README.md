@@ -34,6 +34,19 @@ Construo sistemas para a rede estadual de ensino de Goiás: plataformas de agent
 
 ---
 
+### Pentest
+
+Desenvolvi quatro ferramentas para preparar evidências e acompanhar correções em testes de segurança. Todas processam os arquivos no navegador e incluem exemplos fictícios.
+
+| Código no GitHub | Para que serve | Demo |
+|---|---|---|
+| [Tarja Local](https://github.com/Danielbosco5/tarja-local) | Ocultar dados em capturas de tela e exportar um PNG | [Testar](https://danielbosco5.github.io/tarja-local/) |
+| [HAR Mínimo](https://github.com/Danielbosco5/har-minimo) | Resumir tempos e tamanhos de respostas HTTP por tipo de conteúdo | [Testar](https://danielbosco5.github.io/har-minimo/) |
+| [Confere Evidências](https://github.com/Danielbosco5/confere-evidencias) | Comparar arquivos com um manifesto de hashes SHA-256 | [Testar](https://danielbosco5.github.io/confere-evidencias/) |
+| [Painel de Reteste](https://github.com/Danielbosco5/painel-de-reteste) | Registrar retestes e gerar relatórios em Markdown | [Testar](https://danielbosco5.github.io/painel-de-reteste/) |
+
+---
+
 ### Ferramentas de IA
 
 Criei 16 ferramentas em português para testar buscas, planejar o uso de LLMs e avaliar modelos e dados. Cada demo roda no navegador, com exemplos fictícios e opção de importar seu próprio JSON.
