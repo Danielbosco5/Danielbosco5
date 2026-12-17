@@ -37,12 +37,12 @@ Construo sistemas para a rede estadual de ensino de Goiás: plataformas de agent
 
 ### Stack
 
-**IA & Agentes** — RAG, agentes e subagentes, LangChain, ChromaDB, Qdrant, embeddings, busca híbrida (BM25 + vetorial), Gemini, Llama (Ollama), Claude
-**Backend** — Python (FastAPI), Node.js (Express), APIs REST, JWT, RBAC
-**Frontend** — React, Next.js, TypeScript, Tailwind CSS, Material-UI, Radix UI, Vite
-**Dados** — SQL Server, PostgreSQL, SQLite, Supabase
-**Automação** — n8n, integrações com WhatsApp e APIs REST
-**Infra & Segurança** — Docker, Azure Pipelines (CI/CD), Linux, Windows Server, cibersegurança, LGPD
+- **IA & Agentes** — RAG, agentes e subagentes, LangChain, ChromaDB, Qdrant, embeddings, busca híbrida (BM25 + vetorial), Gemini, Llama (Ollama), Claude
+- **Backend** — Python (FastAPI), Node.js (Express), APIs REST, JWT, RBAC
+- **Frontend** — React, Next.js, TypeScript, Tailwind CSS, Material-UI, Radix UI, Vite
+- **Dados** — SQL Server, PostgreSQL, SQLite, Supabase
+- **Automação** — n8n, integrações com WhatsApp e APIs REST
+- **Infra & Segurança** — Docker, Azure Pipelines (CI/CD), Linux, Windows Server, cibersegurança, LGPD
 
 ---
 
