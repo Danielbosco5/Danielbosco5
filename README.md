@@ -9,6 +9,16 @@ Construo sistemas para a rede estadual de ensino de Goiás: plataformas de agent
 
 ---
 
+### Pulso Lab · Hardware e sistemas embarcados
+
+Qual bit mudou depois da atualização do firmware? No **Fagulha**, um Raspberry Pi Pico captura quatro canais com PIO e DMA. A bancada alinha os quadros SPI e aponta a primeira divergência em cada um.
+
+Também criei 19 experimentos para Arduino Uno R3. Dá para executar o firmware no navegador, ouvir o **Maracá**, jogar **Quasar** e exportar os sinais em VCD.
+
+[Abrir a bancada](https://danielbosco5.github.io/pulso-lab/) · [Explorar os 20 projetos](https://github.com/Danielbosco5/pulso-lab) · [Montar o Fagulha](https://github.com/Danielbosco5/pulso-lab/tree/main/firmware/Fagulha)
+
+---
+
 ### Projetos
 
 #### IA aplicada
